@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+data/processed/*.csv
+!data/processed/.gitkeep
+outputs/figures/*.png
+outputs/*.json
+outputs/*.csv
+outputs/*.npy
+*.egg-info/
+.pytest_cache/
